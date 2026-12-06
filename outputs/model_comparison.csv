@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Logistic Regression (Baseline),0.8348,0.3671,0.6444,0.4677,0.8009
+Decision Tree (depth=7),0.8478,0.3903,0.625,0.4805,0.7907
+Random Forest (Ensemble),0.8627,0.4268,0.6379,0.5114,0.8152
