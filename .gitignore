@@ -1,0 +1,17 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large dataset & model files (excluded per course guidelines)
+data/*.csv
+outputs/*.pkl
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
