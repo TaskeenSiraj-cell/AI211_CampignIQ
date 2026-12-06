@@ -1,0 +1,1 @@
+Download bank-additional-full.csv from UCI Machine Learning Repository and place it in this folder.
